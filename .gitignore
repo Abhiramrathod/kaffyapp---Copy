@@ -3,6 +3,8 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+/**/node_modules
+/data/kafka
 
 ### STS ###
 .apt_generated
@@ -31,3 +33,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Vite build output (generated into kaffyapp-web resources) ###
+kaffyapp-web/src/main/resources/static/
